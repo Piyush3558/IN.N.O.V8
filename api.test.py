@@ -1,0 +1,2 @@
+# todo: Add your api key here
+apikey = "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"

@@ -1,0 +1,15 @@
+2026-02-15 23:19:30 | INFO | jarvis | Logger initialized
+2026-02-15 23:22:03 | INFO | jarvis | Logger initialized
+2026-02-15 23:24:15 | INFO | jarvis | Logger initialized
+2026-02-15 23:25:17 | INFO | jarvis | Logger initialized
+2026-02-15 23:31:17 | INFO | jarvis | Logger initialized
+2026-02-15 23:31:33 | WARNING | jarvis | Transcription failed: Library cublas64_12.dll is not found or cannot be loaded
+2026-02-15 23:32:50 | INFO | jarvis | Logger initialized
+2026-02-15 23:36:43 | INFO | jarvis | Logger initialized
+2026-02-15 23:40:14 | INFO | jarvis | Logger initialized
+2026-02-15 23:41:39 | INFO | jarvis | Logger initialized
+2026-02-15 23:42:03 | INFO | jarvis | Logger initialized
+2026-02-15 23:43:16 | INFO | jarvis | Logger initialized
+2026-02-15 23:50:34 | INFO | jarvis | Logger initialized
+2026-02-15 23:50:41 | INFO | jarvis | Using microphone index=1 name=Microphone Array (Realtek(R) Au sample_rate=44100
+2026-02-15 23:50:46 | INFO | jarvis | Using microphone index=1 name=Microphone Array (Realtek(R) Au sample_rate=44100
