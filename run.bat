@@ -25,6 +25,4 @@ if "%NEED_INSTALL%"=="1" (
   type nul > .venv\.jarvis_deps_ready
 )
 
-set JARVIS_WHISPER_DEVICE=cpu
-set JARVIS_WHISPER_COMPUTE_TYPE=int8
 .venv\Scripts\python.exe main.py
